@@ -136,11 +136,11 @@ public:
     // Implement robot-specific resouce management
     bool checkForConflict(const std::list<ControllerInfo>& info) const
     {
-       // this list of controllers can be running at the same time
+       // this list of controllers cannot be running at the same time
        ... 
        return true;
 
-       // this list of controller cannot be running at the same time
+       // this list of controller can be running at the same time
        ...
        return false;
     }
