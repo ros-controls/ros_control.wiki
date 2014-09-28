@@ -107,7 +107,7 @@ public:
 
     // register the MyRobot class itself to make the 'someCoolFunction' available
     // the MyRobot class inherits from HardwareInterface to make this possible
-    registerInteface(this);
+    registerInterface(this);
   }
 
   void someCoolFunction();
@@ -118,9 +118,9 @@ public:
 So the custom interfaces could be nothing more than adding any number of function calls to your robot class, and registering the robot class itself.  These robot-specific functions will only be available to controllers that are specifically designed for your robot, but at the same time, your robot will still work with standard controllers using the standard interfaces of your robot. 
 
 == Resource Management ==
-The controller manager keeps track of which resource are in use by each of the controllers. A resource can be something like 'right_elbow_join', 'base', 'left_arm', 'wrist_joints'. Pretty much anything you'd like to use for your specific robot.  Resources are specified in the hardware interface. For example, the !PositionJointInterface uses the joint names as resources. You can of course implement your own hardware interface, and define your own resources.  When controllers are getting initialized, they request a number of resources from the hardware interface; these requests get recorded by the controller manager. So the controller manager knows exactly which controller has requested which resources.
+The controller manager keeps track of which resource are in use by each of the controllers. A resource can be something like 'right_elbow_joint', 'base', 'left_arm', 'wrist_joints'. Pretty much anything you'd like to use for your specific robot.  Resources are specified in the hardware interface. For example, the !PositionJointInterface uses the joint names as resources. You can of course implement your own hardware interface, and define your own resources.  When controllers are getting initialized, they request a number of resources from the hardware interface; these requests get recorded by the controller manager. So the controller manager knows exactly which controller has requested which resources.
 
-The RobotHW class has a simple default implementation for resource management: it simple prevents two controllers that are using the same resource to be running at the same time. Note that two controllers that are using the same resource can be loaded at the same time, but can't be running at the same time. If this simple resource management scheme fits your robot, you don't need to do anything, the controller manager will automatically apply this scheme. If your robot needs a different scheme, you can easily create your own, by implementing one single function:
+The RobotHW class has a simple default implementation for resource management: it simply prevents two controllers that are using the same resource to be running at the same time. Note that two controllers that are using the same resource can be loaded at the same time, but can't be running at the same time. If this simple resource management scheme fits your robot, you don't need to do anything, the controller manager will automatically apply this scheme. If your robot needs a different scheme, you can easily create your own, by implementing one single function:
 {{{
 class MyRobot : public hardware_interface::RobotHW
 {
