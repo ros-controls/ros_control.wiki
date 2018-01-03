@@ -1,7 +1,6 @@
 == Stability ==
-Actively under development but targeted for initial release in ROS Hydro.
 
-Compatibility: We are developing this library against ROS Fuerte, Groovy, and Hydro.
+`ros_control` is not pretty stable but frequently receives smaller improvements.
 
 == Links ==
  * [[Writing a new Controller|controller_interface]]
