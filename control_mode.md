@@ -1,1 +1,0 @@
-This tutorial has been moved to the [ros wiki](http://wiki.ros.org/ros_control/Tutorials/Switching%20control%20modes%20in%20hardware). The other tutorials in this wiki should also be moved soon.
