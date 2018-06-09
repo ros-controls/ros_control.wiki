@@ -5,7 +5,6 @@
 == Links ==
  * [[Writing a new Controller|controller_interface]]
  * [[Setting up a new Robot|hardware_interface]]
- * [[Switching control modes in hardware|control_mode]]
  * [[Setting up a transmissions interface |transmission_interface]]
  * [[Setting up a joint limits interface |joint_limits_interface]]
  * [[Ideas for ros_control 2.0|ros_control_2.0]]
