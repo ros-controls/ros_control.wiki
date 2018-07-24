@@ -1,6 +1,6 @@
 == Stability ==
 
-`ros_control` is not pretty stable but frequently receives smaller improvements.
+`ros_control` is now pretty stable but frequently receives smaller improvements.
 
 == Links ==
  * [[Writing a new Controller|controller_interface]]
