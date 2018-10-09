@@ -146,6 +146,7 @@ PLUGINLIB_EXPORT_CLASS(myrobots_hardware_interface::MyRobot1Interface, hardware_
 Same for myrobot2_hw.hpp and .cpp but with number "2" everywhere. 
 Note that init is returning bool, if init will return false then combohw will fail to initialise. 
 Note that init, read and write has parameters, they are strictly and has to be written like this.
+Note that constructor and destructor are parameterless.
 Note that PLUGINLIB_EXPORT_CLASS is outside of namespace.
 
 Content of combo_control_node.cpp:
