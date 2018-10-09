@@ -8,4 +8,5 @@
  * [[Setting up a transmissions interface |transmission_interface]]
  * [[Setting up a joint limits interface |joint_limits_interface]]
  * [[Ideas for ros_control 2.0|Ros-control-2.0]]
+ * [[Writing combined hardware interface |Writing CombinedRobotHW]]
 
