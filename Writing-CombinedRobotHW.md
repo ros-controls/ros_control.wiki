@@ -167,7 +167,7 @@ int main(int argc, char** argv){
 
     controller_manager::ControllerManager cm(&hw,nh);
 
-    ros::Duration period(1.0/200);
+    ros::Duration period(1.0/200); // 200Hz update rate
 
     ROS_INFO("combo_control started");
     while(ros::ok()){
@@ -201,7 +201,7 @@ myrobot2_hw:
     - mr2_joint2
 ```
 This file descripces of what hardware the robot is made.
-Note that joints from different devices are named differently.
+Note that joints from different devices are named differently. The joint names has to be the same as in urdf.
 
 Content of controllers.yaml:
 ```
@@ -253,7 +253,7 @@ comboRobot:
             goal: 0.5
 
 ```
-Note that both devices are now in one controller.
+Note that both devices are now in one controller. Joint names has to be the same as in urdf.
 
 Content of myrobots_hw_plugin.xml:
 ```
