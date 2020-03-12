@@ -1,3 +1,8 @@
+== Hardware Interfaces ==
+
+The hardware interfaces are used by ROS control in conjunction with one of the available ROS controllers to send ({{{write()}}}) commands to the hardware and receive ({{{read()}}}) joint states from it.
+
+
 == Setting up a new robot ==
 
 This page walks you through the steps to set up a new robot to work with the controller manager. When you make your robot support one or more of the standard interfaces, you will be able to take advantage of a large library of controllers that work on the standard interfaces. 
