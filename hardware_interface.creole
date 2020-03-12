@@ -2,6 +2,21 @@
 
 The hardware interfaces are used by ROS control in conjunction with one of the available ROS controllers to send ({{{write()}}}) commands to the hardware and receive ({{{read()}}}) joint states from it.
 
+A list of available hardware interfaces (via the Hardware Resource Manager) as of this writing:
+
+* Joint Command Interface - Hardware interface to support commanding an array of joints. Note that these commands can have any semantic meaning as long as they each can be represented by a single double, they are not necessarily effort commands. To specify a meaning to this command, see the derived classes:
+** Effort Joint Interface - for commanding effort-based joints.
+** Velocity Joint Interface - for commanding velocity-based joints.
+** Position Joint Interface - for commanding position-based joints.
+* Joint State Interfaces - Hardware interface to support reading the state of an array of named joints, each of which has some position, velocity, and effort (force or torque).
+* Actuator State Interfaces - Hardware interface to support reading the state of an array of named actuators, each of which has some position, velocity, and effort (force or torque).
+* Actuator Command Interfaces
+** Effort Actuator Interface
+** Velocity Actuator Interface
+** Position Actuator Interface
+* Force-torque sensor Interface
+* IMU sensor Interface
+
 
 == Setting up a new robot ==
 
