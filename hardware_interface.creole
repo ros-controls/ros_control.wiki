@@ -18,7 +18,7 @@ A list of available hardware interfaces (via the Hardware Resource Manager) as o
 * IMU sensor Interface
 
 
-Note that {{{hardware_interface::CommandJointInterface}}} allows both reading joint state and commanding [effort|velocity|position]-based joints (see this [[https://answers.ros.org/question/209619/differences-between-hardware-interfaces/?answer=209636#post-id-209636|answer]]).
+Note that {{{hardware_interface::CommandJointInterface}}} allows both reading joint state and commanding [effort|velocity|position]-based joints (see this [[answer|https://answers.ros.org/question/209619/differences-between-hardware-interfaces/?answer=209636#post-id-209636]]).
 
 == Setting up a new robot ==
 
