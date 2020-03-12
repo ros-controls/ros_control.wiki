@@ -7,7 +7,8 @@ This page walks you through the steps to set up a new robot to work with the con
 
 
 === Using an existing interface ===
-Suppose we have a robot with 2 joints: A & B. Both joints are position controlled. In this case, your robot should provide the standard `JointPositionInterface` and the `JointStateInterface`, so it can re-use all controllers that are already written to work with the `JointPositionInterface` and the `JointStateInterface`. The code would look like this:
+Suppose we have a robot with 2 joints: A & B. Both joints are position controlled. In this case, you define a {{{hardware_interface::RobotHW}}} for your robot that should provide the standard {{{JointPositionInterface}}} and the {{{JointStateInterface}}}, so it can re-use all controllers that are already written to work with the {{{JointPositionInterface}}} and the {{{JointStateInterface}}}. The code would look like this:
+
 ```c++
 #include <hardware_interface/joint_command_interface.h>
 #include <hardware_interface/joint_state_interface.h>
