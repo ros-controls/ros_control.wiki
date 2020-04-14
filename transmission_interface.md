@@ -165,3 +165,7 @@ private:
   double j_cmd_pos[3];
 };
 ```
+
+## Loading transmission interface from URDF
+
+Rather than manually specifying the transmission elements, you can also load them from the URDF using the `TransmissionInterfaceLoader`, for which an example exists in the [docs](http://docs.ros.org/melodic/api/transmission_interface/html/c++/classtransmission__interface_1_1TransmissionInterfaceLoader.html#details).
