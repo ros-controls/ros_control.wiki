@@ -46,6 +46,7 @@ The first example shows the different ways of populating joint limits data struc
 #include <ros/ros.h>
 
 #include <joint_limits_interface/joint_limits.h>
+#include <joint_limits_interface/joint_limits_interface.h>
 #include <joint_limits_interface/joint_limits_urdf.h>
 #include <joint_limits_interface/joint_limits_rosparam.h>
 
