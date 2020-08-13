@@ -167,14 +167,14 @@ int main(int argc, char** argv){
 
     controller_manager::ControllerManager cm(&hw,nh);
 
-    ros::Duration period(1.0/200); // 200Hz update rate
+    ros::Rate rate(200); // 200Hz update rate
 
     ROS_INFO("combo_control started");
     while(ros::ok()){
-        hw.read(ros::Time::now(), period);
-        cm.update(ros::Time::now(), period);
-        hw.write(ros::Time::now(), period);
-        period.sleep();
+        hw.read(ros::Time::now(), rate.expectedCycleTime());
+        cm.update(ros::Time::now(), rate.expectedCycleTime());
+        hw.write(ros::Time::now(), rate.expectedCycleTime());
+        rate.sleep();
     }
 
     spinner.stop();
