@@ -35,7 +35,7 @@ myrobots_hw_plugin.xml
 ```
 
 Content of myrobot1_hw.hpp:
-``` 
+```cpp
 #include <iostream>
 #include <hardware_interface/joint_state_interface.h>
 #include <hardware_interface/joint_command_interface.h>
@@ -80,7 +80,7 @@ protected:
 
 ```
 Content of myrobot1_hw.cpp:
-```
+```cpp
 #include <combo_control/myrobot1_hw.hpp>
 
 namespace myrobots_hardware_interface
@@ -150,7 +150,7 @@ Note that constructor and destructor are parameterless.
 Note that PLUGINLIB_EXPORT_CLASS is outside of namespace.
 
 Content of combo_control_node.cpp:
-```
+```cpp
 #include <iostream>
 #include <ros/ros.h>
 #include <combined_robot_hw/combined_robot_hw.h>
@@ -185,7 +185,7 @@ return 0;
 CombinedRobotHW will do all the work for loading parameters from parameter server and initialisating and starting all controllers and hardware. Note that we use one controller manager for handling two RobotHWs.
 
 Content of hardware.yaml:
-```
+```yaml
 robot_hardware:
   - myrobot1_hw
   - myrobot2_hw
@@ -204,7 +204,7 @@ This file descripces of what hardware the robot is made.
 Note that joints from different devices are named differently. The joint names has to be the same as in urdf.
 
 Content of controllers.yaml:
-```
+```yaml
 comboRobot:
     myrobot1:
       hardware_interface:
@@ -256,7 +256,7 @@ comboRobot:
 Note that both devices are now in one controller. Joint names has to be the same as in urdf.
 
 Content of myrobots_hw_plugin.xml:
-```
+```xml
 <library path="lib/libmyrobots_hardware_interfaces">
   <class name="myrobots_hardware_interface/MyRobot1Interface" type="myrobots_hardware_interface::MyRobot1Interface" base_class_type="hardware_interface::RobotHW">
     <description>
@@ -273,7 +273,7 @@ Content of myrobots_hw_plugin.xml:
 This file register our myrobot_hw classes as plugins of packages combo_control.
 
 Content of package.xml:
-```
+```xml
 <?xml version="1.0"?>
 <package format="2">
   <name>combo_control</name>
@@ -304,7 +304,7 @@ Content of package.xml:
 Note the export tag and his contents.
 
 Content of CMakeLists.txt:
-```
+```cmake
 cmake_minimum_required(VERSION 2.8.3)
 project(combo_control)
 
@@ -340,7 +340,7 @@ target_link_libraries(combo_control_node ${catkin_LIBRARIES})
 Note that we create library myrobots_hardware_interfaces that is mentioned in myrobots_hw_plugin.xml
 
 Content of combo_control.launch:
-```
+```xml
 <launch>
     <rosparam file="$(find combo_control)/config/controllers.yaml" command="load"/>
     <rosparam file="$(find combo_control)/config/hardware.yaml" command="load"/>
