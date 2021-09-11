@@ -19,7 +19,7 @@ A joint limits specification in URDF format looks like:
 ```
 Soft joint limits can only be specified through URDF at the moment. In turn, URDF does not support acceleration and jerk limits. These values can be provided by an additional YAML specification.
 
-The YAML specification can thus be used not only to specify acceleration and jerk limits, but also to override the position, velocity and effort values contained in a URDF description (eg. with more conservative ones). A joint limits specification in YAML format that can be loaded to the ROS parameter server looks like:
+The YAML specification can thus be used not only to specify acceleration and jerk limits, but also to override the position, velocity and effort values contained in a URDF description but only with more conservative ones (e.g. a smaller max_position in the yaml rosparam will override a larger `<joint limit upper=...`) . A joint limits specification in YAML format that can be loaded to the ROS parameter server looks like:
 ```yaml
 joint_limits:
   foo_joint:
