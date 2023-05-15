@@ -1,13 +1,11 @@
 Welcome to the `ros_control` Project! This wiki is intended to provide a detailed walkthrough of selected features of the `ros_control` project, and is thus intended to be a supplement to the [ROS](http://wiki.ros.org/ros_control) wiki.  Feel free to explore the sections below to get started.
 
 ## Table of Contents
-1. [Main Resources: The ROS Wiki](##Main)
-2. [Stability](##Stability)
-3. [Detailed Walkthrough of Selected Examples](##Detailed )
-4. [Main Resources: The ROS Wiki](##Main)
-5. [Main Resources: The ROS Wiki](##Main)
+1. [Main Resources: The ROS Wiki](#The-ROS-Wiki-as-the-Main Resource)
+2. [Stability](#stability)
+3. [Detailed Walkthrough of Selected Examples](#Detailed-Walkthrough-of-Selected-Examples)
 
-## Main Resources: The ROS Wiki
+## The ROS Wiki as the Main Resource
 The documentation of the `ros_control` package can be found on the official page of the [ROS](http://wiki.ros.org/ros_control) wiki. The aim of this wiki is to present a more detailed discussion of selected implementation cases.
 
 ## Stability
